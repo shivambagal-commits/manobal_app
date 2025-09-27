@@ -1,0 +1,38 @@
+name: mental
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_generative_ai: ^0.2.0
+  audioplayers: ^6.0.0
+  url_launcher: ^6.1.10
+  cupertino_icons: ^1.0.2
+  http: ^1.2.1
+  provider: ^6.1.1
+  fl_chart: ^0.68.0
+  image_picker: ^1.1.2
+  intl: ^0.18.0
+  firebase_core: ^4.1.1
+  firebase_auth: ^6.1.0
+  cloud_firestore: ^6.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/audio/mindfulness_audio.mp3
+    - assets/images/meditation_image.jpg
+    - assets/images/chatimg.jpg
+    - assets/images/slogo.png
+    

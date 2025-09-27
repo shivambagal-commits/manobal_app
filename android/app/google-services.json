@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "219446877805",
+    "project_id": "manobal-b188e",
+    "storage_bucket": "manobal-b188e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:219446877805:android:7f56c28f4fbc59c5982964",
+        "android_client_info": {
+          "package_name": "com.example.mental"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDRppbLzlIalWQNYJKKXK9vPfK8WAO9lcU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
